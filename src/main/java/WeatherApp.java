@@ -4,7 +4,7 @@ import java.util.Scanner;
 
 public class WeatherApp {
     // Constante para la llave de la API de OpenWeatherMap.
-    private static final String API_KEY = "ab4e277a8647b614c56a07f3191d1ac8";
+    private static final String API_KEY = "TU_API_KEY";
 
     public static void main(String[] args) {
         // Inicializa el objeto para leer la entrada del usuario desde la consola.
