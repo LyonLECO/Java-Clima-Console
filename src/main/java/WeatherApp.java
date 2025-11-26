@@ -39,13 +39,15 @@ public class WeatherApp {
             double temperaturaMinCelsius = temperaturaMin - 273.15;
             double temperaturaMaxCelsius = temperaturaMax - 273.15;
 
-            // Imprime el resultado.
+            // Imprime el resultado en KELVIN.
             System.out.println("--- Resultado ---");
             System.out.println("Ciudad: " + nombre);
             System.out.println("Temperatura (K): " + temperaturaKelvin);
             System.out.println("Temperatura Minima (K): " + temperaturaMin);
             System.out.println("Temperatura Maxima (K): " + temperaturaMax);
             System.out.println("===========================================");
+
+            // Imprime el resultado en CELSIUS.
             System.out.println("--- TEMPERATURAS EN CELSIUS ---");
             System.out.println("Ciudad: " + nombre);
             System.out.printf("Temperatura (C): %.2f%n", temperaturaCelsius);
